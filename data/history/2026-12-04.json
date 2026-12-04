@@ -1,0 +1,173 @@
+{
+  "source": "TOBB",
+  "sourceUrl": "https://borsa.tobb.org.tr/index.php",
+  "date": "2026-12-04",
+  "count": 15,
+  "prices": [
+    {
+      "product": "ARPA BEYAZ (3. GRUP)",
+      "unit": "KG",
+      "exchange": "CORUM TICARET BORSASI",
+      "time": "10:28:00",
+      "min": 14.68,
+      "max": 14.8,
+      "average": 14.75,
+      "quantity": 20500.0,
+      "trades": 3.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (1.DERECE)",
+      "unit": "KG",
+      "exchange": "BANDIRMA TICARET BORSASI",
+      "time": "10:15:00",
+      "min": 18.13,
+      "max": 19.31,
+      "average": 18.994,
+      "quantity": 19000.0,
+      "trades": 3.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (1.DERECE)",
+      "unit": "KG",
+      "exchange": "EDIRNE TICARET BORSASI",
+      "time": "11:25:00",
+      "min": 17.71,
+      "max": 19.705,
+      "average": 18.778,
+      "quantity": 104000.0,
+      "trades": 9.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (2.DERECE)",
+      "unit": "KG",
+      "exchange": "EDIRNE TICARET BORSASI",
+      "time": "11:25:00",
+      "min": 17.41,
+      "max": 19.237,
+      "average": 18.087,
+      "quantity": 27000.0,
+      "trades": 2.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (3.DERECE)",
+      "unit": "KG",
+      "exchange": "CORUM TICARET BORSASI",
+      "time": "10:28:00",
+      "min": 16.06,
+      "max": 17.34,
+      "average": 16.48,
+      "quantity": 46500.0,
+      "trades": 8.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (3.DERECE)",
+      "unit": "KG",
+      "exchange": "EDIRNE TICARET BORSASI",
+      "time": "11:25:00",
+      "min": 16.69,
+      "max": 17.23,
+      "average": 16.825,
+      "quantity": 16000.0,
+      "trades": 2.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU BEYAZ SERT (2.DERECE)",
+      "unit": "KG",
+      "exchange": "BANDIRMA TICARET BORSASI",
+      "time": "10:15:00",
+      "min": 19.03,
+      "max": 19.03,
+      "average": 19.03,
+      "quantity": 8000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "BUĞDAY DİĞER KIRMIZI (1.DERECE)",
+      "unit": "KG",
+      "exchange": "UZUNKOPRU TICARET BORSASI",
+      "time": "10:37:00",
+      "min": 16.85,
+      "max": 18.545,
+      "average": 18.224,
+      "quantity": 30000.0,
+      "trades": 5.0
+    },
+    {
+      "product": "BUĞDAY YEMLİK KIRMIZI",
+      "unit": "KG",
+      "exchange": "CORUM TICARET BORSASI",
+      "time": "10:28:00",
+      "min": 15.0,
+      "max": 15.12,
+      "average": 15.06,
+      "quantity": 35000.0,
+      "trades": 2.0
+    },
+    {
+      "product": "BUĞDAY YEMLİK KIRMIZI",
+      "unit": "KG",
+      "exchange": "EDIRNE TICARET BORSASI",
+      "time": "11:25:00",
+      "min": 17.23,
+      "max": 17.23,
+      "average": 17.23,
+      "quantity": 1500.0,
+      "trades": 1.0
+    },
+    {
+      "product": "BUĞDAY BAREM DIŞI",
+      "unit": "KG",
+      "exchange": "BANDIRMA TICARET BORSASI",
+      "time": "10:15:00",
+      "min": 17.92,
+      "max": 19.03,
+      "average": 18.425,
+      "quantity": 11000.0,
+      "trades": 2.0
+    },
+    {
+      "product": "ARPA BAREM DIŞI",
+      "unit": "KG",
+      "exchange": "BANDIRMA TICARET BORSASI",
+      "time": "10:15:00",
+      "min": 15.3,
+      "max": 15.3,
+      "average": 15.3,
+      "quantity": 2000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "AYÇİÇEĞİ YAĞLIK",
+      "unit": "KG",
+      "exchange": "EDIRNE TICARET BORSASI",
+      "time": "11:25:00",
+      "min": 29.53,
+      "max": 34.91,
+      "average": 33.736,
+      "quantity": 123500.0,
+      "trades": 19.0
+    },
+    {
+      "product": "AYÇİÇEĞİ YAĞLIK",
+      "unit": "KG",
+      "exchange": "UZUNKOPRU TICARET BORSASI",
+      "time": "10:37:00",
+      "min": 31.492,
+      "max": 36.28,
+      "average": 34.239,
+      "quantity": 82000.0,
+      "trades": 14.0
+    },
+    {
+      "product": "İNCİR KURU NATÜREL",
+      "unit": "KG",
+      "exchange": "NAZILLI TICARET BORSASI",
+      "time": "08:37:00",
+      "min": 30.0,
+      "max": 334.0,
+      "average": 105.95,
+      "quantity": 93061.0,
+      "trades": 3.0
+    }
+  ]
+}
