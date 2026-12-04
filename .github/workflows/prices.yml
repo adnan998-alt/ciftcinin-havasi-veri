@@ -15,25 +15,43 @@ concurrency:
 
 jobs:
   update:
-    runs-on: ubuntu-latest
+    runs-on: windows-latest
+
     steps:
       - uses: actions/checkout@v4
 
-      - name: Update CA certificates
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Download TOBB prices
+        shell: pwsh
         run: |
-          sudo apt-get update
-          sudo apt-get install --reinstall -y ca-certificates
-          sudo update-ca-certificates
+          $ErrorActionPreference = "Stop"
+          $r = Invoke-WebRequest -Uri "https://borsa.tobb.org.tr/index.php" -TimeoutSec 60
+          if ($r.StatusCode -ne 200) {
+            throw "TOBB connection failed"
+          }
+          $r.Content | Set-Content -Path tobb.html -Encoding utf8
+          Write-Host "TOBB download successful"
 
       - name: Fetch and validate prices
-        run: python3 scripts/update_prices.py
+        run: python scripts/update_prices.py tobb.html
 
       - name: Publish changed prices
+        shell: pwsh
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data/latest.json
-          if ! git diff --cached --quiet; then
+          git diff --cached --quiet
+          if ($LASTEXITCODE -eq 1) {
             git commit -m "Update TOBB prices"
+            if ($LASTEXITCODE -ne 0) { throw "Commit failed" }
             git push
-          fi
+            if ($LASTEXITCODE -ne 0) { throw "Push failed" }
+          } elseif ($LASTEXITCODE -ne 0) {
+            throw "Git diff failed"
+          }
+          exit 0
