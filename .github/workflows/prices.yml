@@ -1,20 +1,33 @@
+
 name: TOBB prices
+
 on:
   workflow_dispatch:
   schedule:
     - cron: '0 6,9,12,15 * * *'
+
 permissions:
   contents: write
+
 concurrency:
   group: tobb-prices
   cancel-in-progress: false
+
 jobs:
   update:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
+      - name: Update CA certificates
+        run: |
+          sudo apt-get update
+          sudo apt-get install --reinstall -y ca-certificates
+          sudo update-ca-certificates
+
       - name: Fetch and validate prices
         run: python3 scripts/update_prices.py
+
       - name: Publish changed prices
         run: |
           git config user.name "github-actions[bot]"
