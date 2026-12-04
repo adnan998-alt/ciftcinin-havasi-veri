@@ -2,8 +2,30 @@
   "source": "TOBB",
   "sourceUrl": "https://borsa.tobb.org.tr/index.php",
   "date": "2026-12-04",
-  "count": 15,
+  "count": 24,
   "prices": [
+    {
+      "product": "MISIR SARI",
+      "unit": "KG",
+      "exchange": "ESKISEHIR TICARET BORSASI",
+      "time": "15:44:00",
+      "min": 11106.0,
+      "max": 13968.0,
+      "average": 12485.0,
+      "quantity": 266540.0,
+      "trades": 19.0
+    },
+    {
+      "product": "YULAF",
+      "unit": "KG",
+      "exchange": "ESKISEHIR TICARET BORSASI",
+      "time": "15:44:00",
+      "min": 17231.0,
+      "max": 17231.0,
+      "average": 17231.0,
+      "quantity": 10000.0,
+      "trades": 1.0
+    },
     {
       "product": "ARPA BEYAZ (3. GRUP)",
       "unit": "KG",
@@ -71,6 +93,17 @@
       "trades": 2.0
     },
     {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (3.DERECE)",
+      "unit": "KG",
+      "exchange": "SUNGURLU TICARET BORSASI",
+      "time": "16:17:00",
+      "min": 15.5,
+      "max": 15.5,
+      "average": 15.5,
+      "quantity": 3000.0,
+      "trades": 1.0
+    },
+    {
       "product": "BUĞDAY ANADOLU BEYAZ SERT (2.DERECE)",
       "unit": "KG",
       "exchange": "BANDIRMA TICARET BORSASI",
@@ -79,6 +112,17 @@
       "max": 19.03,
       "average": 19.03,
       "quantity": 8000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "BUĞDAY EKMEKLİK KIRMIZI YARI SERT (2.DERECE)",
+      "unit": "KG",
+      "exchange": "ESKISEHIR TICARET BORSASI",
+      "time": "15:44:00",
+      "min": 18000.0,
+      "max": 18000.0,
+      "average": 18000.0,
+      "quantity": 11320.0,
       "trades": 1.0
     },
     {
@@ -91,6 +135,17 @@
       "average": 18.224,
       "quantity": 30000.0,
       "trades": 5.0
+    },
+    {
+      "product": "BUĞDAY DİĞER KIRMIZI (3.DERECE)",
+      "unit": "KG",
+      "exchange": "SUNGURLU TICARET BORSASI",
+      "time": "16:17:00",
+      "min": 15.5,
+      "max": 16.4,
+      "average": 15.831,
+      "quantity": 7000.0,
+      "trades": 3.0
     },
     {
       "product": "BUĞDAY YEMLİK KIRMIZI",
@@ -157,6 +212,50 @@
       "average": 34.239,
       "quantity": 82000.0,
       "trades": 14.0
+    },
+    {
+      "product": "ZEYTİNYAĞI SIZMA",
+      "unit": "KG",
+      "exchange": "EDREMİT TİCARET BORSASI",
+      "time": "16:01:00",
+      "min": 250.0,
+      "max": 275.0,
+      "average": 253.81,
+      "quantity": 5900.0,
+      "trades": 2.0
+    },
+    {
+      "product": "DANA ETİ KARKAS",
+      "unit": "KG",
+      "exchange": "ANKARA TICARET BORSASI",
+      "time": "15:32:00",
+      "min": 610.0,
+      "max": 640.0,
+      "average": 627.46,
+      "quantity": 7843.0,
+      "trades": 14.0
+    },
+    {
+      "product": "DANA ETİ BUT",
+      "unit": "KG",
+      "exchange": "ANKARA TICARET BORSASI",
+      "time": "15:32:00",
+      "min": 650.0,
+      "max": 695.0,
+      "average": 667.77,
+      "quantity": 20937.0,
+      "trades": 30.0
+    },
+    {
+      "product": "DANA ETİ KOL",
+      "unit": "KG",
+      "exchange": "ANKARA TICARET BORSASI",
+      "time": "15:32:00",
+      "min": 550.0,
+      "max": 600.0,
+      "average": 570.1,
+      "quantity": 39425.0,
+      "trades": 61.0
     },
     {
       "product": "İNCİR KURU NATÜREL",
