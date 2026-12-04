@@ -39,19 +39,67 @@ jobs:
       - name: Fetch and validate prices
         run: python scripts/update_prices.py tobb.html
 
+      - name: Archive daily prices
+        shell: pwsh
+        run: |
+          $ErrorActionPreference = "Stop"
+          $data = Get-Content "data/latest.json" -Raw -Encoding UTF8 | ConvertFrom-Json
+          $date = [string]$data.date
+
+          if ($date -notmatch '^\d{4}-\d{2}-\d{2}$') {
+            throw "Invalid source date"
+          }
+
+          if ($data.count -le 0) {
+            throw "Empty price data"
+          }
+
+          New-Item -ItemType Directory -Force -Path "data/history" | Out-Null
+
+          Copy-Item "data/latest.json" "data/history/$date.json" -Force
+
+          $dates = @(Get-ChildItem "data/history" -Filter "*.json" -File |
+            Sort-Object Name -Descending |
+            ForEach-Object { $_.BaseName })
+
+          $index = [ordered]@{
+            source = "TOBB"
+            latestDate = $date
+            count = $dates.Count
+            dates = $dates
+          }
+
+          $index | ConvertTo-Json -Depth 5 |
+            Set-Content "data/history-index.json" -Encoding utf8
+
+          Write-Host "Archive successful: $date"
+          Write-Host "Archived days: $($dates.Count)"
+
       - name: Publish changed prices
         shell: pwsh
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/latest.json
+
+          git add data/latest.json data/history data/history-index.json
+          if ($LASTEXITCODE -ne 0) {
+            throw "Git add failed"
+          }
+
           git diff --cached --quiet
+
           if ($LASTEXITCODE -eq 1) {
-            git commit -m "Update TOBB prices"
-            if ($LASTEXITCODE -ne 0) { throw "Commit failed" }
+            git commit -m "Update TOBB prices and history"
+            if ($LASTEXITCODE -ne 0) {
+              throw "Commit failed"
+            }
+
             git push
-            if ($LASTEXITCODE -ne 0) { throw "Push failed" }
+            if ($LASTEXITCODE -ne 0) {
+              throw "Push failed"
+            }
           } elseif ($LASTEXITCODE -ne 0) {
             throw "Git diff failed"
           }
+
           exit 0
