@@ -1,0 +1,35 @@
+name: Tarim Haberleri
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '30 5,11,17 * * *'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: tarim-haberleri
+  cancel-in-progress: false
+
+jobs:
+  update-news:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Kaynak baglanti testi
+        shell: pwsh
+        run: |
+          $urls = @(
+            'https://www.tarimorman.gov.tr/',
+            'https://www.tarimorman.gov.tr/Sayfalar/Detay.aspx?Liste=Duyuru',
+            'https://www.tarimorman.gov.tr/TRGM/Sayfalar/Detay.aspx?Liste=Duyuru'
+          )
+          foreach ($url in $urls) {
+            $r = Invoke-WebRequest -Uri $url -TimeoutSec 60
+            Write-Host "$($r.StatusCode) $url"
+            if ($r.StatusCode -ne 200) {
+              throw "Kaynak erisim hatasi"
+            }
+          }
