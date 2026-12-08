@@ -1,0 +1,250 @@
+{
+  "source": "TOBB",
+  "sourceUrl": "https://borsa.tobb.org.tr/index.php",
+  "date": "2026-12-08",
+  "count": 22,
+  "prices": [
+    {
+      "product": "MISIR SARI",
+      "unit": "KG",
+      "exchange": "BANDIRMA TICARET BORSASI",
+      "time": "10:16:00",
+      "min": 15.0,
+      "max": 15.0,
+      "average": 15.0,
+      "quantity": 15000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "ARPA BEYAZ (1. GRUP)",
+      "unit": "KG",
+      "exchange": "ILGIN TİCARET BORSASI",
+      "time": "08:03:00",
+      "min": 15.201,
+      "max": 15.201,
+      "average": 15.201,
+      "quantity": 11000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "ARPA BEYAZ (3. GRUP)",
+      "unit": "KG",
+      "exchange": "CORUM TICARET BORSASI",
+      "time": "09:53:00",
+      "min": 14.92,
+      "max": 14.92,
+      "average": 14.92,
+      "quantity": 6000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (1.DERECE)",
+      "unit": "KG",
+      "exchange": "BANDIRMA TICARET BORSASI",
+      "time": "10:16:00",
+      "min": 16.19,
+      "max": 19.01,
+      "average": 17.544,
+      "quantity": 12500.0,
+      "trades": 2.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (1.DERECE)",
+      "unit": "KG",
+      "exchange": "EDIRNE TICARET BORSASI",
+      "time": "11:09:00",
+      "min": 17.48,
+      "max": 18.62,
+      "average": 17.866,
+      "quantity": 34500.0,
+      "trades": 4.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (2.DERECE)",
+      "unit": "KG",
+      "exchange": "EDIRNE TICARET BORSASI",
+      "time": "11:09:00",
+      "min": 17.18,
+      "max": 17.21,
+      "average": 17.2,
+      "quantity": 18000.0,
+      "trades": 2.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (2.DERECE)",
+      "unit": "KG",
+      "exchange": "SUNGURLU TICARET BORSASI",
+      "time": "16:11:00",
+      "min": 16.2,
+      "max": 16.475,
+      "average": 16.344,
+      "quantity": 10000.0,
+      "trades": 3.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (3.DERECE)",
+      "unit": "KG",
+      "exchange": "CORUM TICARET BORSASI",
+      "time": "09:53:00",
+      "min": 16.0,
+      "max": 18.75,
+      "average": 16.48,
+      "quantity": 70500.0,
+      "trades": 11.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (3.DERECE)",
+      "unit": "KG",
+      "exchange": "EDIRNE TICARET BORSASI",
+      "time": "11:09:00",
+      "min": 17.2,
+      "max": 17.2,
+      "average": 17.2,
+      "quantity": 16000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "BUĞDAY EKMEKLİK KIRMIZI YARI SERT (3.DERECE)",
+      "unit": "KG",
+      "exchange": "ALACA TICARET BORSASI",
+      "time": "10:41:00",
+      "min": 15.4,
+      "max": 15.85,
+      "average": 15.7,
+      "quantity": 12000.0,
+      "trades": 2.0
+    },
+    {
+      "product": "BUĞDAY DİĞER KIRMIZI (1.DERECE)",
+      "unit": "KG",
+      "exchange": "SUNGURLU TICARET BORSASI",
+      "time": "16:11:00",
+      "min": 18.305,
+      "max": 18.305,
+      "average": 18.305,
+      "quantity": 9000.0,
+      "trades": 3.0
+    },
+    {
+      "product": "BUĞDAY DİĞER KIRMIZI (1.DERECE)",
+      "unit": "KG",
+      "exchange": "UZUNKOPRU TICARET BORSASI",
+      "time": "10:36:00",
+      "min": 17.568,
+      "max": 18.42,
+      "average": 18.151,
+      "quantity": 12000.0,
+      "trades": 4.0
+    },
+    {
+      "product": "BUĞDAY YEMLİK KIRMIZI",
+      "unit": "KG",
+      "exchange": "CORUM TICARET BORSASI",
+      "time": "09:53:00",
+      "min": 15.16,
+      "max": 15.16,
+      "average": 15.16,
+      "quantity": 8000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "BUĞDAY BAREM DIŞI",
+      "unit": "KG",
+      "exchange": "BANDIRMA TICARET BORSASI",
+      "time": "10:16:00",
+      "min": 16.5,
+      "max": 18.72,
+      "average": 16.93,
+      "quantity": 31000.0,
+      "trades": 2.0
+    },
+    {
+      "product": "ARPA BAREM DIŞI",
+      "unit": "KG",
+      "exchange": "BANDIRMA TICARET BORSASI",
+      "time": "10:16:00",
+      "min": 15.16,
+      "max": 15.16,
+      "average": 15.16,
+      "quantity": 9000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "NOHUT NATÜREL",
+      "unit": "KG",
+      "exchange": "ALACA TICARET BORSASI",
+      "time": "10:41:00",
+      "min": 29.6,
+      "max": 29.6,
+      "average": 29.6,
+      "quantity": 7000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "AYÇİÇEĞİ YAĞLIK",
+      "unit": "KG",
+      "exchange": "EDIRNE TICARET BORSASI",
+      "time": "11:09:00",
+      "min": 32.12,
+      "max": 33.64,
+      "average": 33.184,
+      "quantity": 10000.0,
+      "trades": 2.0
+    },
+    {
+      "product": "AYÇİÇEĞİ YAĞLIK",
+      "unit": "KG",
+      "exchange": "UZUNKOPRU TICARET BORSASI",
+      "time": "10:36:00",
+      "min": 30.24,
+      "max": 34.017,
+      "average": 31.929,
+      "quantity": 67000.0,
+      "trades": 12.0
+    },
+    {
+      "product": "ZEYTİNYAĞI SIZMA",
+      "unit": "KG",
+      "exchange": "EDREMİT TİCARET BORSASI",
+      "time": "17:06:00",
+      "min": 204.08,
+      "max": 325.0,
+      "average": 301.77,
+      "quantity": 31221.0,
+      "trades": 1.0
+    },
+    {
+      "product": "ANTEP FISTIĞI BOZ İÇ",
+      "unit": "KG",
+      "exchange": "GAZIANTEP TICARET BORSASI",
+      "time": "16:45:00",
+      "min": 1700.0,
+      "max": 2000.0,
+      "average": 1753.61,
+      "quantity": 1595.0,
+      "trades": 2.0
+    },
+    {
+      "product": "İNCİR KURU NATÜREL",
+      "unit": "KG",
+      "exchange": "NAZILLI TICARET BORSASI",
+      "time": "08:40:00",
+      "min": 75.0,
+      "max": 295.0,
+      "average": 154.97,
+      "quantity": 8684.0,
+      "trades": 3.0
+    },
+    {
+      "product": "BADEM İÇ",
+      "unit": "KG",
+      "exchange": "GAZIANTEP TICARET BORSASI",
+      "time": "16:45:00",
+      "min": 601.0,
+      "max": 654.92,
+      "average": 625.79,
+      "quantity": 14697.0,
+      "trades": 4.0
+    }
+  ]
+}
