@@ -2,7 +2,7 @@
   "source": "TOBB",
   "sourceUrl": "https://borsa.tobb.org.tr/index.php",
   "date": "2026-12-24",
-  "count": 17,
+  "count": 24,
   "prices": [
     {
       "product": "ARPA YEMLİK",
@@ -14,6 +14,17 @@
       "average": 14.526,
       "quantity": 15000.0,
       "trades": 2.0
+    },
+    {
+      "product": "MISIR SARI",
+      "unit": "KG",
+      "exchange": "ESKISEHIR TICARET BORSASI",
+      "time": "16:52:00",
+      "min": 11226.0,
+      "max": 14436.0,
+      "average": 13466.0,
+      "quantity": 684520.0,
+      "trades": 36.0
     },
     {
       "product": "ARPA BEYAZ (1. GRUP)",
@@ -80,6 +91,17 @@
       "average": 15.67,
       "quantity": 1000.0,
       "trades": 1.0
+    },
+    {
+      "product": "BUĞDAY EKMEKLİK KIRMIZI YARI SERT (2.DERECE)",
+      "unit": "KG",
+      "exchange": "ESKISEHIR TICARET BORSASI",
+      "time": "16:52:00",
+      "min": 16001.0,
+      "max": 18445.0,
+      "average": 17405.0,
+      "quantity": 21140.0,
+      "trades": 3.0
     },
     {
       "product": "BUĞDAY DİĞER KIRMIZI (1.DERECE)",
@@ -161,12 +183,45 @@
     {
       "product": "ZEYTİNYAĞI SIZMA",
       "unit": "KG",
+      "exchange": "EDREMİT TİCARET BORSASI",
+      "time": "17:26:00",
+      "min": 200.0,
+      "max": 200.0,
+      "average": 200.0,
+      "quantity": 2500.0,
+      "trades": 1.0
+    },
+    {
+      "product": "ZEYTİNYAĞI SIZMA",
+      "unit": "KG",
       "exchange": "NAZILLI TICARET BORSASI",
       "time": "08:38:00",
       "min": 130.0,
       "max": 130.0,
       "average": 130.0,
       "quantity": 653.0,
+      "trades": 1.0
+    },
+    {
+      "product": "KUZU ETİ KARKAS",
+      "unit": "KG",
+      "exchange": "GAZIANTEP TICARET BORSASI",
+      "time": "16:27:00",
+      "min": 680.0,
+      "max": 680.0,
+      "average": 680.0,
+      "quantity": 4420.0,
+      "trades": 1.0
+    },
+    {
+      "product": "DANA ETİ KARKAS",
+      "unit": "KG",
+      "exchange": "GAZIANTEP TICARET BORSASI",
+      "time": "16:27:00",
+      "min": 600.0,
+      "max": 600.0,
+      "average": 600.0,
+      "quantity": 13260.0,
       "trades": 1.0
     },
     {
@@ -181,6 +236,17 @@
       "trades": 3.0
     },
     {
+      "product": "ANTEP FISTIĞI BOZ İÇ",
+      "unit": "KG",
+      "exchange": "GAZIANTEP TICARET BORSASI",
+      "time": "16:27:00",
+      "min": 1900.0,
+      "max": 1909.0,
+      "average": 1905.07,
+      "quantity": 9722.0,
+      "trades": 5.0
+    },
+    {
       "product": "İNCİR KURU NATÜREL",
       "unit": "KG",
       "exchange": "NAZILLI TICARET BORSASI",
@@ -190,6 +256,17 @@
       "average": 296.84,
       "quantity": 21527.0,
       "trades": 5.0
+    },
+    {
+      "product": "ANTEP FISTIĞI KABUKLU",
+      "unit": "KG",
+      "exchange": "GAZIANTEP TICARET BORSASI",
+      "time": "16:27:00",
+      "min": 550.0,
+      "max": 650.0,
+      "average": 593.43,
+      "quantity": 166389.0,
+      "trades": 216.0
     }
   ]
 }
