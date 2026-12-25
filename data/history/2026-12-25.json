@@ -2,8 +2,19 @@
   "source": "TOBB",
   "sourceUrl": "https://borsa.tobb.org.tr/index.php",
   "date": "2026-12-25",
-  "count": 13,
+  "count": 15,
   "prices": [
+    {
+      "product": "MISIR SARI",
+      "unit": "KG",
+      "exchange": "ESKISEHIR TICARET BORSASI",
+      "time": "16:34:00",
+      "min": 8500.0,
+      "max": 14411.0,
+      "average": 13217.0,
+      "quantity": 705520.0,
+      "trades": 34.0
+    },
     {
       "product": "ARPA BEYAZ (3. GRUP)",
       "unit": "KG",
@@ -25,6 +36,17 @@
       "average": 16.5,
       "quantity": 62500.0,
       "trades": 6.0
+    },
+    {
+      "product": "BUĞDAY EKMEKLİK KIRMIZI YARI SERT (2.DERECE)",
+      "unit": "KG",
+      "exchange": "ESKISEHIR TICARET BORSASI",
+      "time": "16:34:00",
+      "min": 15000.0,
+      "max": 15000.0,
+      "average": 15000.0,
+      "quantity": 2140.0,
+      "trades": 1.0
     },
     {
       "product": "BUĞDAY YEMLİK KIRMIZI",
