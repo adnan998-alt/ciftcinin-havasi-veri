@@ -1,0 +1,19 @@
+{
+  "source": "TOBB",
+  "sourceUrl": "https://borsa.tobb.org.tr/index.php",
+  "date": "2026-12-26",
+  "count": 1,
+  "prices": [
+    {
+      "product": "MISIR SARI",
+      "unit": "KG",
+      "exchange": "ESKISEHIR TICARET BORSASI",
+      "time": "12:01:00",
+      "min": 10555.0,
+      "max": 13750.0,
+      "average": 12881.0,
+      "quantity": 180080.0,
+      "trades": 8.0
+    }
+  ]
+}

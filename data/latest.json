@@ -1,173 +1,19 @@
 {
   "source": "TOBB",
   "sourceUrl": "https://borsa.tobb.org.tr/index.php",
-  "date": "2026-12-25",
-  "count": 15,
+  "date": "2026-12-26",
+  "count": 1,
   "prices": [
     {
       "product": "MISIR SARI",
       "unit": "KG",
       "exchange": "ESKISEHIR TICARET BORSASI",
-      "time": "16:34:00",
-      "min": 8500.0,
-      "max": 14411.0,
-      "average": 13217.0,
-      "quantity": 705520.0,
-      "trades": 34.0
-    },
-    {
-      "product": "ARPA BEYAZ (3. GRUP)",
-      "unit": "KG",
-      "exchange": "CORUM TICARET BORSASI",
-      "time": "09:58:00",
-      "min": 14.82,
-      "max": 15.01,
-      "average": 14.92,
-      "quantity": 9000.0,
-      "trades": 2.0
-    },
-    {
-      "product": "BUĞDAY ANADOLU KIRMIZI SERT (3.DERECE)",
-      "unit": "KG",
-      "exchange": "CORUM TICARET BORSASI",
-      "time": "09:58:00",
-      "min": 16.48,
-      "max": 16.53,
-      "average": 16.5,
-      "quantity": 62500.0,
-      "trades": 6.0
-    },
-    {
-      "product": "BUĞDAY EKMEKLİK KIRMIZI YARI SERT (2.DERECE)",
-      "unit": "KG",
-      "exchange": "ESKISEHIR TICARET BORSASI",
-      "time": "16:34:00",
-      "min": 15000.0,
-      "max": 15000.0,
-      "average": 15000.0,
-      "quantity": 2140.0,
-      "trades": 1.0
-    },
-    {
-      "product": "BUĞDAY YEMLİK KIRMIZI",
-      "unit": "KG",
-      "exchange": "ALACA TICARET BORSASI",
-      "time": "11:03:00",
-      "min": 15.65,
-      "max": 16.3,
-      "average": 15.95,
-      "quantity": 10000.0,
-      "trades": 3.0
-    },
-    {
-      "product": "BUĞDAY YEMLİK KIRMIZI",
-      "unit": "KG",
-      "exchange": "CORUM TICARET BORSASI",
-      "time": "09:58:00",
-      "min": 14.85,
-      "max": 15.45,
-      "average": 15.15,
-      "quantity": 11000.0,
-      "trades": 2.0
-    },
-    {
-      "product": "ZEYTİNYAĞI SIZMA",
-      "unit": "KG",
-      "exchange": "EDREMİT TİCARET BORSASI",
-      "time": "15:35:00",
-      "min": 165.0,
-      "max": 175.0,
-      "average": 174.83,
-      "quantity": 29609.0,
-      "trades": 1.0
-    },
-    {
-      "product": "ZEYTİN YEŞİL HUSUSİ",
-      "unit": "KG",
-      "exchange": "EDREMİT TİCARET BORSASI",
-      "time": "15:35:00",
-      "min": 100.0,
-      "max": 100.0,
-      "average": 100.0,
-      "quantity": 60000.0,
-      "trades": 1.0
-    },
-    {
-      "product": "KUZU ETİ KARKAS",
-      "unit": "KG",
-      "exchange": "ANKARA TICARET BORSASI",
-      "time": "14:18:00",
-      "min": 750.0,
-      "max": 800.0,
-      "average": 775.994,
-      "quantity": 2537.0,
-      "trades": 17.0
-    },
-    {
-      "product": "KUZU ETİ KOL",
-      "unit": "KG",
-      "exchange": "ANKARA TICARET BORSASI",
-      "time": "14:18:00",
-      "min": 580.0,
-      "max": 650.0,
-      "average": 601.025,
-      "quantity": 2711.0,
+      "time": "12:01:00",
+      "min": 10555.0,
+      "max": 13750.0,
+      "average": 12881.0,
+      "quantity": 180080.0,
       "trades": 8.0
-    },
-    {
-      "product": "DANA ETİ KARKAS",
-      "unit": "KG",
-      "exchange": "ANKARA TICARET BORSASI",
-      "time": "14:18:00",
-      "min": 620.0,
-      "max": 650.0,
-      "average": 629.828,
-      "quantity": 1023.0,
-      "trades": 2.0
-    },
-    {
-      "product": "DANA ETİ KARKAS",
-      "unit": "KG",
-      "exchange": "NAZILLI TICARET BORSASI",
-      "time": "08:36:00",
-      "min": 400.0,
-      "max": 420.0,
-      "average": 401.24,
-      "quantity": 4840.0,
-      "trades": 1.0
-    },
-    {
-      "product": "DANA ETİ BUT",
-      "unit": "KG",
-      "exchange": "ANKARA TICARET BORSASI",
-      "time": "14:18:00",
-      "min": 650.0,
-      "max": 650.0,
-      "average": 650.0,
-      "quantity": 224.0,
-      "trades": 1.0
-    },
-    {
-      "product": "DANA ETİ KOL",
-      "unit": "KG",
-      "exchange": "ANKARA TICARET BORSASI",
-      "time": "14:18:00",
-      "min": 550.0,
-      "max": 580.0,
-      "average": 556.352,
-      "quantity": 11806.0,
-      "trades": 6.0
-    },
-    {
-      "product": "İNCİR KURU NATÜREL",
-      "unit": "KG",
-      "exchange": "NAZILLI TICARET BORSASI",
-      "time": "08:36:00",
-      "min": 61.9,
-      "max": 475.0,
-      "average": 136.54,
-      "quantity": 186484.0,
-      "trades": 10.0
     }
   ]
 }
