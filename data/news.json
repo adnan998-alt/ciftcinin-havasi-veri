@@ -1,7 +1,14 @@
 {
-  "updatedAt": "2026-12-29T01:13:49.8259843Z",
+  "updatedAt": "2026-12-29T13:52:25.4525687Z",
   "count": 26,
   "news": [
+    {
+      "title": "BAKAN YUMAKLI: “2027 YILI GÜVENİLİR GIDA İÇİN DÖNÜM NOKTASI OLACAK”",
+      "source": "Tarım ve Orman Bakanlığı",
+      "category": "Tarım",
+      "url": "https://www.tarimorman.gov.tr/Haber/7475/Bakan-Yumakli-2027-Yili-Guvenilir-Gida-Icin-Donum-Noktasi-Olacak",
+      "publishedAt": null
+    },
     {
       "title": "TARIM VE ORMAN BAKANLIĞINDAN YILBAŞI ÖNCESİNDE 81 İLDE EŞ ZAMANLI GIDA DENETİMİ",
       "source": "Tarım ve Orman Bakanlığı",
@@ -35,13 +42,6 @@
       "source": "Tarım ve Orman Bakanlığı",
       "category": "Tarım",
       "url": "https://www.tarimorman.gov.tr/Haber/7469/Bakanlar-Yumakli-Ve-Bolat-Tobbda-Lisansli-Depoculuk-Toplantisinda-Bir-Araya-Geldi",
-      "publishedAt": null
-    },
-    {
-      "title": "BU YIL 1 MİLYON 346 BİN GIDA DENETİMİ GERÇEKLEŞTİRİLDİ",
-      "source": "Tarım ve Orman Bakanlığı",
-      "category": "Tarım",
-      "url": "https://www.tarimorman.gov.tr/Haber/7463/Bu-Yil-1-Milyon-346-Bin-Gida-Denetimi-Gerceklestirildi",
       "publishedAt": null
     },
     {
@@ -115,6 +115,27 @@
       "publishedAt": null
     },
     {
+      "title": "TARDİP Hayvan Gölgeliği Yapımı İşi İhale Sonuç İlanı",
+      "source": "Tarım ve Orman Bakanlığı",
+      "category": "Tarım",
+      "url": "https://www.tarimorman.gov.tr/Duyuru/2774/Tardip-Hayvan-Golgeligi-Yapimi-Isi-Ihale-Sonuc-Ilani",
+      "publishedAt": null
+    },
+    {
+      "title": "TARDİP Sıvat Yapımı ve Montajı İşi İhale Sonuç İlanı (2.2.BÜGEM.CW.RFB.02)",
+      "source": "Tarım ve Orman Bakanlığı",
+      "category": "Tarım",
+      "url": "https://www.tarimorman.gov.tr/Duyuru/2775/Tardip-Sivat-Yapimi-Ve-Montaji-Isi-Ihale-Sonuc-Ilani-_2-2-Bugem-Cw-Rfb-02_",
+      "publishedAt": null
+    },
+    {
+      "title": "TARDİP Tuz Çalısı Fidanı Sevk Hazırlığı, Nakli, Dikim Yeri Hazırlığı ve Dikimi İ ...",
+      "source": "Tarım ve Orman Bakanlığı",
+      "category": "Tarım",
+      "url": "https://www.tarimorman.gov.tr/Duyuru/2776/Tardip-Tuz-Calisi-Fidani-Sevk-Hazirligi-Nakli-Dikim-Yeri-Hazirligi-Ve-Dikimi-Ihale-Sonuc-Ilani-_2-2-Bugem-Ncs-08_",
+      "publishedAt": null
+    },
+    {
       "title": "9. Bölge Müdürlüğü Ankara Soğuksu MP İşletmecilik İhale İlanı",
       "source": "Tarım ve Orman Bakanlığı",
       "category": "Tarım",
@@ -161,27 +182,6 @@
       "source": "Tarım ve Orman Bakanlığı",
       "category": "Tarım",
       "url": "https://www.tarimorman.gov.tr/Duyuru/2728/14-Bolge-Mudurlugu-Bitlis-Nemrut-Kalderasi-Milli-Parki-Isletmecilik-Ihale-Ilani",
-      "publishedAt": null
-    },
-    {
-      "title": "4. Bölge Müdürlüğü Muğla Ölüdeniz Kıdrak Tabiat Parkı İşletmecilik İhale İlanı",
-      "source": "Tarım ve Orman Bakanlığı",
-      "category": "Tarım",
-      "url": "https://www.tarimorman.gov.tr/Duyuru/2723/4-Bolge-Mudurlugu-Mugla-Oludeniz-Kidrak-Tabiat-Parki-Isletmecilik-Ihale-Ilani",
-      "publishedAt": null
-    },
-    {
-      "title": "9. Bölge Müdürlüğü Ankara Kompakt Fotoğraf Makinesi ve Dürbün Satın Alımı İhale ...",
-      "source": "Tarım ve Orman Bakanlığı",
-      "category": "Tarım",
-      "url": "https://www.tarimorman.gov.tr/Duyuru/2715/9-Bolge-Mudurlugu-Ankara-Kompakt-Fotograf-Makinesi-Ve-Durbun-Satin-Alimi-Ihale-Ilani",
-      "publishedAt": null
-    },
-    {
-      "title": "6. Bölge Müdürlüğü Isparta Gölcük Tabiat Parkı Mal Alımı İhale İlanı",
-      "source": "Tarım ve Orman Bakanlığı",
-      "category": "Tarım",
-      "url": "https://www.tarimorman.gov.tr/Duyuru/2707/6-Bolge-Mudurlugu-Isparta-Golcuk-Tabiat-Parki-Mal-Alimi-Ihale-Ilani",
       "publishedAt": null
     }
   ]
