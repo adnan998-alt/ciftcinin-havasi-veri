@@ -1,0 +1,173 @@
+{
+  "source": "TOBB",
+  "sourceUrl": "https://borsa.tobb.org.tr/index.php",
+  "date": "2026-12-30",
+  "count": 15,
+  "prices": [
+    {
+      "product": "MISIR SARI",
+      "unit": "KG",
+      "exchange": "ESKISEHIR TICARET BORSASI",
+      "time": "16:14:00",
+      "min": 12778.0,
+      "max": 14456.0,
+      "average": 13773.0,
+      "quantity": 164980.0,
+      "trades": 8.0
+    },
+    {
+      "product": "YULAF",
+      "unit": "KG",
+      "exchange": "ILGIN TİCARET BORSASI",
+      "time": "08:06:00",
+      "min": 14.778,
+      "max": 14.778,
+      "average": 14.778,
+      "quantity": 1000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "ARPA BEYAZ (2.GRUP)",
+      "unit": "KG",
+      "exchange": "ESKISEHIR TICARET BORSASI",
+      "time": "16:14:00",
+      "min": 15701.0,
+      "max": 15701.0,
+      "average": 15701.0,
+      "quantity": 3500.0,
+      "trades": 1.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (1.DERECE)",
+      "unit": "KG",
+      "exchange": "BANDIRMA TICARET BORSASI",
+      "time": "10:11:00",
+      "min": 17.0,
+      "max": 17.0,
+      "average": 17.0,
+      "quantity": 26840.0,
+      "trades": 1.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (1.DERECE)",
+      "unit": "KG",
+      "exchange": "EDIRNE TICARET BORSASI",
+      "time": "12:21:00",
+      "min": 18.82,
+      "max": 19.05,
+      "average": 18.838,
+      "quantity": 13000.0,
+      "trades": 2.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (2.DERECE)",
+      "unit": "KG",
+      "exchange": "EDIRNE TICARET BORSASI",
+      "time": "12:21:00",
+      "min": 19.64,
+      "max": 19.64,
+      "average": 19.64,
+      "quantity": 1500.0,
+      "trades": 1.0
+    },
+    {
+      "product": "BUĞDAY ANADOLU KIRMIZI SERT (3.DERECE)",
+      "unit": "KG",
+      "exchange": "EDIRNE TICARET BORSASI",
+      "time": "12:21:00",
+      "min": 17.54,
+      "max": 17.54,
+      "average": 17.54,
+      "quantity": 7000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "BUĞDAY EKMEKLİK KIRMIZI YARI SERT (2.DERECE)",
+      "unit": "KG",
+      "exchange": "ESKISEHIR TICARET BORSASI",
+      "time": "16:14:00",
+      "min": 16900.0,
+      "max": 17691.0,
+      "average": 17585.0,
+      "quantity": 32340.0,
+      "trades": 2.0
+    },
+    {
+      "product": "BUĞDAY DİĞER KIRMIZI (1.DERECE)",
+      "unit": "KG",
+      "exchange": "UZUNKOPRU TICARET BORSASI",
+      "time": "10:42:00",
+      "min": 17.0,
+      "max": 21.309,
+      "average": 19.079,
+      "quantity": 24000.0,
+      "trades": 3.0
+    },
+    {
+      "product": "BUĞDAY EKMEKLİK BEYAZ YUMUŞAK (1.DERECE)",
+      "unit": "KG",
+      "exchange": "ILGIN TİCARET BORSASI",
+      "time": "08:06:00",
+      "min": 15.667,
+      "max": 15.667,
+      "average": 15.667,
+      "quantity": 1000.0,
+      "trades": 1.0
+    },
+    {
+      "product": "AYÇİÇEĞİ YAĞLIK",
+      "unit": "KG",
+      "exchange": "UZUNKOPRU TICARET BORSASI",
+      "time": "10:42:00",
+      "min": 31.98,
+      "max": 34.8,
+      "average": 33.13,
+      "quantity": 40000.0,
+      "trades": 8.0
+    },
+    {
+      "product": "ZEYTİNYAĞI SIZMA",
+      "unit": "KG",
+      "exchange": "EDREMİT TİCARET BORSASI",
+      "time": "17:16:00",
+      "min": 235.61,
+      "max": 252.83,
+      "average": 244.28,
+      "quantity": 16528.0,
+      "trades": 1.0
+    },
+    {
+      "product": "ANTEP FISTIĞI BOZ İÇ",
+      "unit": "KG",
+      "exchange": "GAZIANTEP TICARET BORSASI",
+      "time": "16:59:00",
+      "min": 1750.0,
+      "max": 2000.0,
+      "average": 1841.17,
+      "quantity": 3794.0,
+      "trades": 19.0
+    },
+    {
+      "product": "İNCİR KURU NATÜREL",
+      "unit": "KG",
+      "exchange": "NAZILLI TICARET BORSASI",
+      "time": "08:47:00",
+      "min": 190.0,
+      "max": 500.0,
+      "average": 363.79,
+      "quantity": 29470.0,
+      "trades": 3.0
+    },
+    {
+      "product": "ANTEP FISTIĞI KABUKLU",
+      "unit": "KG",
+      "exchange": "GAZIANTEP TICARET BORSASI",
+      "time": "16:59:00",
+      "min": 580.0,
+      "max": 650.0,
+      "average": 639.14,
+      "quantity": 200922.0,
+      "trades": 148.0
+    }
+  ]
+}
