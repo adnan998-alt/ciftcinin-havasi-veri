@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T22:48:56.1731878Z",
+  "updatedAt": "2026-12-30T13:05:04.9232106Z",
   "count": 26,
   "news": [
     {
@@ -42,6 +42,13 @@
       "source": "Tarım ve Orman Bakanlığı",
       "category": "Tarım",
       "url": "https://www.tarimorman.gov.tr/Haber/7469/Bakanlar-Yumakli-Ve-Bolat-Tobbda-Lisansli-Depoculuk-Toplantisinda-Bir-Araya-Geldi",
+      "publishedAt": null
+    },
+    {
+      "title": "Bitkisel Üretim İstatistikleri 2026 İstatistik Bülteni",
+      "source": "Tarım ve Orman Bakanlığı",
+      "category": "Tarım",
+      "url": "https://www.tarimorman.gov.tr/Duyuru/2777/Bitkisel-Uretim-Istatistikleri-2026-Istatistik-Bulteni",
       "publishedAt": null
     },
     {
@@ -105,13 +112,6 @@
       "source": "Tarım ve Orman Bakanlığı",
       "category": "Tarım",
       "url": "https://www.tarimorman.gov.tr/Duyuru/2765/2027-Yili-Tarimsal-Yayim-Ve-Danismanlik-Destegi-Basvurulari-Basliyor",
-      "publishedAt": null
-    },
-    {
-      "title": "2027 Yılı Kamu Konut Tahsis Talep Başvuruları",
-      "source": "Tarım ve Orman Bakanlığı",
-      "category": "Tarım",
-      "url": "https://www.tarimorman.gov.tr/Duyuru/2764/2027-Yili-Kamu-Konut-Tahsis-Talep-Basvurulari",
       "publishedAt": null
     },
     {
