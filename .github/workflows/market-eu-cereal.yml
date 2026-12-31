@@ -1,0 +1,30 @@
+name: EU cereal market prices
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "13 7 * * *"
+permissions:
+  contents: write
+concurrency:
+  group: ch-eu-cereal
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Fetch and validate European weekly market prices
+        run: python scripts/ch_eu_cereal.py --out data/eu-cereal-latest.json
+      - name: Publish only verified European price file
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/eu-cereal-latest.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "Update EU weekly cereal market prices"
+          git pull --rebase origin main
+          git push origin HEAD:main
