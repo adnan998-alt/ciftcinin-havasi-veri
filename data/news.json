@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T13:54:23.0765807Z",
+  "updatedAt": "2027-01-01T22:51:33.4611471Z",
   "count": 26,
   "news": [
     {
@@ -150,13 +150,6 @@
       "publishedAt": null
     },
     {
-      "title": "İstanbul (Pendik), İzmir (Bornova) ve Konya Veteriner Kontrol Enstitü Müdürlükle ...",
-      "source": "Tarım ve Orman Bakanlığı",
-      "category": "Tarım",
-      "url": "https://www.tarimorman.gov.tr/Duyuru/2745/Istanbul-_pendik_-Izmir-_bornova_-Ve-Konya-Veteriner-Kontrol-Enstitu-Mudurlukleri-Bunyesinde-Biyoguvenlik-Seviyesi-2-_bsl-2_-Ve-Biyoguvenlik-Seviyesi-3-_bsl-3_-Laboratuvarlari-Yapim-Isi-Sonuc-Bildirimi",
-      "publishedAt": null
-    },
-    {
       "title": "14. Bölge Müdürlüğü Bitlis Nemrut Kalderası Milli Parkı İşletmecilik İhale İlanı ...",
       "source": "Tarım ve Orman Bakanlığı",
       "category": "Tarım",
@@ -182,6 +175,13 @@
       "source": "Tarım ve Orman Bakanlığı",
       "category": "Tarım",
       "url": "https://www.tarimorman.gov.tr/Duyuru/2728/14-Bolge-Mudurlugu-Bitlis-Nemrut-Kalderasi-Milli-Parki-Isletmecilik-Ihale-Ilani",
+      "publishedAt": null
+    },
+    {
+      "title": "4. Bölge Müdürlüğü Muğla Ölüdeniz Kıdrak Tabiat Parkı İşletmecilik İhale İlanı",
+      "source": "Tarım ve Orman Bakanlığı",
+      "category": "Tarım",
+      "url": "https://www.tarimorman.gov.tr/Duyuru/2723/4-Bolge-Mudurlugu-Mugla-Oludeniz-Kidrak-Tabiat-Parki-Isletmecilik-Ihale-Ilani",
       "publishedAt": null
     }
   ]
